@@ -18,7 +18,6 @@
 - 🚀 Exploring hackathons and open-source contributions
 - 🎯 Aspiring AI Engineer
 
-
 ### 💻 Tech Stack
 
 <p align="center">
@@ -33,12 +32,7 @@
   <img src="https://img.shields.io/badge/Artificial%20Intelligence-Focused-purple?style=for-the-badge" />
 </p>
 
-### 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-</p>
 
 ### 🚀 Featured Projects
 
@@ -71,9 +65,4 @@
   <b>Learning • Building • Innovating</b>
 </p>
 
-### 👀 Profile Visitors
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS" />
-</p>
-
+https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=blueviolet&style=for-the-badge
