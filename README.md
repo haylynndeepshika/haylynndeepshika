@@ -18,15 +18,27 @@
 - 🚀 Exploring hackathons and open-source contributions
 - 🎯 Aspiring AI Engineer
 
+
 ### 💻 Tech Stack
 
-**Languages:** Python | Java | C++ | SQL
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,html,css,js,mysql,mongodb,git,github,vscode" />
+</p>
 
-**Web:** HTML | CSS | JavaScript
+### 🤖 AI & Data Science
 
-**AI & Data Science:** Machine Learning | Pandas | NumPy
+<p align="center">
+  <img src="https://img.shields.io/badge/Machine%20Learning-Expertise-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Data%20Science-Learning-green?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Artificial%20Intelligence-Focused-purple?style=for-the-badge" />
+</p>
 
-**Tools:** Git | GitHub | VS Code | MongoDB
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+</p>
 
 ### 🚀 Featured Projects
 
@@ -57,5 +69,11 @@
 
 <p align="center">
   <b>Learning • Building • Innovating</b>
+</p>
+
+### 👀 Profile Visitors
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS" />
 </p>
 
